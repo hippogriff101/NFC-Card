@@ -1,0 +1,8 @@
+Designator,Footprint,Quantity,Value,LCSC Part #,JLC total,Per board
+C1,0603,5,220n,C21120,$0.0390,$0.0078
+D1,0805,5,Yellow LED,C2296,$0.0740,$0.0148
+R1,0603,5,47,C23182,$0.0075,$0.0015
+U1,NXP_SOT902-3_XQFN-8_1.6x1.6mm_P0.5mm,5,NT3H2111W0FHKH,C710403,$2.7485,$0.5497
+PCB,,5,2-layer PCB,,$2.00,$0.40
+PCBA,,5,JLC assembly,,$13.91,$2.78
+Total,,,,,$18.78,$3.76
